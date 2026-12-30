@@ -1,1 +1,32 @@
-{"skill": "f578aba9.ea79bb1e", "harness": "1.1", "name": "明日の投稿準備", "prompt": "X運用の明日の投稿準備をホーム画面のウィジェットに表示したい。朝は準備できないので前日に準備して、毎日の準備で投稿を回していく。前日中にタスクを行い、ウィジェットに表示しておく。やることがもっとわかりやすいように全部網羅的に書いて欲しい。", "look": {"level": 2, "style": "発車標の時刻", "idea": "明日やることを全部並べ、何件残っているか", "hero": "あと◯件（まだ済んでいないやることの数）", "archetype": "color-coded list", "palette": "deep green, white ink, yellow time chips", "type": "default"}, "hosts": [], "location": false, "settings": [], "connector": null, "feed": true, "updates": [{"kind": "chat", "origin": "asked", "words": "前日中にタスクを行い、ウィジェットに表示しておく"}, {"kind": "clock", "origin": "inferred", "every": 1440}]}
+{
+ "skill": "f578aba9.a55bbfe2",
+ "harness": "1.1",
+ "name": "明日の投稿準備",
+ "prompt": "X運用の明日の投稿準備をホーム画面のウィジェットに表示したい。朝は準備できないので前日に準備して、毎日の準備で投稿を回していく。前日中にタスクを行い、ウィジェットに表示しておく。やることがもっとわかりやすいように全部網羅的に書いて欲しい。",
+ "look": {
+  "level": 2,
+  "style": "発車標の時刻",
+  "idea": "明日やることを全部並べ、何件残っているか",
+  "hero": "あと◯件（まだ済んでいないやることの数）",
+  "archetype": "color-coded list",
+  "palette": "deep green, white ink, yellow time chips",
+  "type": "default"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "asked",
+   "words": "前日中にタスクを行い、ウィジェットに表示しておく"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
