@@ -1,0 +1,6 @@
+{"level": 2, "use": "personal", "core": "明日の投稿（時刻・フック・テーマ）と、画像作成・予約の済み/未", "asked": "", "theme": false, "build": "digest", "things": ["予約投稿の時刻表", "原稿の付箋", "新聞の見出し", "印刷所の校正刷り", "駅の発車標", "チェックリスト"], "ideas": [
+{"name": "発車標の時刻", "body": "左に大きな時刻の札（08:00 / 18:00）、右に見出し2行。白地に赤の時刻札", "holds": "時刻札=投稿時刻、見出し=フック、右端の丸=予約済みか", "detail": "本文全文と画像プロンプト全文は出さない", "own": false, "ground": "#FFFFFF #D93A2B #1C1C1E #8E8E93, dark #16171A", "type": "default", "rows": "時刻札 + フック2行 + 予約チェック", "fit": 5},
+{"name": "付箋ボード", "body": "黄色い付箋が投稿ごとに1枚", "holds": "付箋1枚=1投稿、付箋の色=未/済", "detail": "テーマ説明", "own": false, "ground": "#FFF6C7 #3A3000 #E0B400, dark #2A2610", "type": "rounded", "rows": "付箋の中に時刻と見出し", "fit": 3},
+{"name": "朝刊の見出し", "body": "太い見出し文字と細い罫線、紙面風の段組", "holds": "見出し=フック、段=時刻", "detail": "チェック", "own": false, "ground": "#F7F7F5 #111111 #C62828, dark #121212", "type": "default", "rows": "罫線で区切った段", "fit": 3},
+{"name": "白いカード", "body": "白地に黒文字と灰色の補足、赤は残り件数だけ", "holds": "上に残り件数、下に投稿の行", "detail": "装飾", "own": false, "ground": "#FFFFFF #1C1C1E #8E8E93 #D93A2B, dark #1C1C1E", "type": "default", "rows": "時刻 灰色 + フック黒", "fit": 4, "calm": true}
+]}
